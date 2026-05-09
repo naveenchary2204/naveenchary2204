@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm [Cheryala Naveen] 👋
 
-<!--
-**naveenchary2204/naveenchary2204** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Graduate (2025) with 8.36 CGPA | Pursuing MCA (2027)
+💻 Aspiring Software Developer from India
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Languages:** Java, SQL
+- **Frontend:** HTML, CSS
+- **Database:** MySQL
+- **Tools:** Eclipse, VS Code, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm working on
+- Building projects with Java + MySQL
+- Actively looking for internships & fresher roles
+
+## 📫 Connect with me
+- LinkedIn: linkedin.com/in/naveen-cheryala-067284249
+- Email: naveenchary2004@gmail.com
