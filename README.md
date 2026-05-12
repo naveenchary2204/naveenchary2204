@@ -1,4 +1,4 @@
-# Hi, I'm [Cheryala Naveen] 👋
+# Hi, I'm Cheryala Naveen 👋
 
 🎓 BCA Graduate (2025) with 8.36 CGPA | Pursuing MCA (2027)
 💻 Aspiring Software Developer from India
