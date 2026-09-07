@@ -4,7 +4,7 @@
 💻 Aspiring Software Developer from India
 
 ## 🛠️ Skills
-- **Languages:** Java, SQL
+- **Languages:** Java, SQL, JavaScript
 - **Frontend:** HTML, CSS
 - **Database:** MySQL
 - **Tools:** Eclipse, VS Code, Git
